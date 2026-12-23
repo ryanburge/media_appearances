@@ -36,6 +36,19 @@
     z-index: 100;
   }
 
+  .back-home {
+    display: inline-block;
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 0.68rem;
+    color: var(--muted);
+    text-decoration: none;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-bottom: 0.45rem;
+    transition: color 0.15s;
+  }
+  .back-home:hover { color: var(--accent); }
+
   .masthead h1 {
     font-family: 'Playfair Display', serif;
     font-size: 2.4rem;
@@ -81,7 +94,7 @@
     flex-wrap: wrap;
     background: var(--paper);
     position: sticky;
-    top: 108px;
+    top: 130px;
     z-index: 99;
   }
 
@@ -283,7 +296,7 @@
   @media (max-width: 700px) {
     header, .controls, main { padding-left: 1.2rem; padding-right: 1.2rem; }
     .masthead h1 { font-size: 1.6rem; }
-    .controls { top: 88px; flex-wrap: wrap; }
+    .controls { top: 110px; flex-wrap: wrap; }
 
     .filter-toggle {
       display: flex;
@@ -321,6 +334,7 @@
 
 <header>
   <div class="masthead">
+    <a class="back-home" href="https://drburge.com/">&larr; drburge.com</a>
     <h1 onclick="clearFilters()">Ryan Burge — Media</h1>
     <div class="byline">Press · Interviews · Commentary · Appearances</div>
   </div>
